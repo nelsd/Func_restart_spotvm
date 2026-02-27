@@ -1,0 +1,38 @@
+{
+  "version": "2.0",
+  "managedDependency": {
+    "enabled": true
+  },
+  "extensionBundle": {
+        "id": "Microsoft.Azure.Functions.ExtensionBundle",
+        "version": "[4.0.0, 5.0.0)"
+    },
+  "functionTimeout": "02:30:00",
+  "functions": ["restart_vm_on_blob_trigger"],  
+  "logging": {
+    "logLevel": {
+      "default": "Trace",
+      "Host": "Trace",
+      "Function": "Trace",
+      "Host.Aggregator": "Trace",
+      "Function.restart_vm_on_blob_trigger": "Trace",
+      "Function.restart_vm_on_blob_trigger.User": "Trace"
+    },
+    "applicationInsights": {
+      "samplingSettings": {
+        "isEnabled": true
+      },
+      "enableLiveMetrics": true,
+      "enableDependencyTracking": true,
+      "enablePerformanceCountersCollection": true,
+      "httpAutoCollectionOptions": {
+        "enableHttpTriggerExtendedInfoCollection": true
+      }
+    }
+  },
+  "extensions": {
+    "blobs": {
+      "maxDegreeOfParallelism": 1
+    }
+  }
+}

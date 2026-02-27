@@ -1,0 +1,13 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python
+# azure-monitor-opentelemetry
+
+azure-functions>=1.21.0
+azure-core>=1.38.2
+azure-data-tables>=12.7.0
+azure-storage-blob>=12.24.0
+azurefunctions-extensions-bindings-blob
+azure-functions>=1.21.0
+azure-mgmt-compute
+requests>=2.32.5
+azure.identity>=1.25.2
